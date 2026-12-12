@@ -42,32 +42,3 @@ if __name__ == "__main__":
         else:
             for denomination, count in bills.items():
                 print(f"  {count} x ${denomination}")
-
-
-# Help example
-# class HelpHandler:
-#     def __init__(self, name, topic=None, next_handler=None):
-#         self._name = name
-#         self._topic = topic
-#         self._next_handler = next_handler
-#
-#     def handle_help(self):
-#         if self._topic is not None:
-#             return f"{self._name}: {self._topic}"
-#         if self._next_handler is not None:
-#             return self._next_handler.handle_help()
-#         return "No help available."
-#
-#
-# if __name__ == "__main__":
-#     application = HelpHandler("Application", "Show all help topics.")
-#     print_dialog = HelpHandler("Print dialog", "How to print.", application)
-#     orientation_button = HelpHandler(
-#         "Orientation button", "How to change paper orientation.", print_dialog
-#     )
-#     copies_button = HelpHandler("Copies button", next_handler=print_dialog)
-#     unnamed_dialog = HelpHandler("Dialog", next_handler=application)
-#     cancel_button = HelpHandler("Cancel button", next_handler=unnamed_dialog)
-#
-#     for button in (orientation_button, copies_button, cancel_button):
-#         print(button.handle_help())
